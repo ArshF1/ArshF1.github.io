@@ -100,7 +100,7 @@
     "architect hierarchical RAG.",
     "tune hybrid retrieval.",
     "turn docs into LLM-ready data.",
-    "cut response times by 60%."
+    "cut response times by 80%."
   ];
 
   const typedEl = document.getElementById("typed");
